@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | VoteSecure</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🗳️ VoteSecure</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="candidates.html">Candidates</a>
+        <a href="results.html">Results</a>
+    </nav>
+
+</header>
+
+<div class="auth-container">
+
+    <div class="auth-box">
+
+        <div class="auth-icon">🔐</div>
+
+        <h1>Voter Login</h1>
+
+        <p>Login to access your voting dashboard.</p>
+
+        <form id="loginForm">
+
+            <label>Voter ID</label>
+
+            <input
+                type="text"
+                id="voterID"
+                placeholder="Enter your voter ID"
+                required
+            >
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit" class="btn primary full">
+                Login
+            </button>
+
+        </form>
+
+        <p class="bottom-text">
+            Don't have an account?
+            <a href="register.html">Register here</a>
+        </p>
+
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

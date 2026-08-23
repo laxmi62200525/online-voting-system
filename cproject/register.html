@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voter Registration | VoteSecure</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🗳️ VoteSecure
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="candidates.html">Candidates</a>
+        <a href="results.html">Results</a>
+        <a href="login.html" class="nav-btn">Login</a>
+    </nav>
+
+</header>
+
+
+<!-- ================================
+     REGISTRATION SECTION
+================================ -->
+
+<section class="registration-section">
+
+    <div class="registration-container">
+
+        <!-- LEFT INFORMATION PANEL -->
+
+        <div class="registration-info">
+
+            <span class="registration-badge">
+                🗳️ VOTER REGISTRATION
+            </span>
+
+            <h1>
+                Your Voice<br>
+                <span>Starts Here.</span>
+            </h1>
+
+            <p>
+                Create your voter account and participate
+                in the election securely and easily.
+            </p>
+
+            <div class="registration-benefits">
+
+                <div class="benefit">
+                    <div class="benefit-icon">🔐</div>
+
+                    <div>
+                        <h3>Secure Registration</h3>
+                        <p>Your voter information is protected.</p>
+                    </div>
+                </div>
+
+
+                <div class="benefit">
+                    <div class="benefit-icon">⚡</div>
+
+                    <div>
+                        <h3>Quick & Easy</h3>
+                        <p>Register in just a few simple steps.</p>
+                    </div>
+                </div>
+
+
+                <div class="benefit">
+                    <div class="benefit-icon">✓</div>
+
+                    <div>
+                        <h3>One Voter, One Vote</h3>
+                        <p>Duplicate voting is prevented.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- REGISTRATION FORM -->
+
+        <div class="registration-card">
+
+            <div class="form-header">
+
+                <div class="form-icon">
+                    👤
+                </div>
+
+                <div>
+                    <h2>Create Account</h2>
+
+                    <p>
+                        Register as a voter
+                    </p>
+                </div>
+
+            </div>
+
+
+            <form action="#" method="post">
+
+
+                <!-- VOTER ID -->
+
+                <div class="form-group">
+
+                    <label for="voterId">
+                        Voter ID
+                    </label>
+
+                    <div class="input-box">
+                        <span>🪪</span>
+
+                        <input
+                            type="text"
+                            id="voterId"
+                            name="voterId"
+                            placeholder="Enter voter ID"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- FULL NAME -->
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Full Name
+                    </label>
+
+                    <div class="input-box">
+                        <span>👤</span>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- AGE -->
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="age">
+                            Age
+                        </label>
+
+                        <div class="input-box">
+                            <span>🎂</span>
+
+                            <input
+                                type="number"
+                                id="age"
+                                name="age"
+                                placeholder="Age"
+                                min="18"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <!-- GENDER -->
+
+                    <div class="form-group">
+
+                        <label for="gender">
+                            Gender
+                        </label>
+
+                        <div class="input-box">
+
+                            <span>⚧</span>
+
+                            <select
+                                id="gender"
+                                name="gender"
+                                required
+                            >
+
+                                <option value="">
+                                    Select
+                                </option>
+
+                                <option value="male">
+                                    Male
+                                </option>
+
+                                <option value="female">
+                                    Female
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHONE -->
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <div class="input-box">
+
+                        <span>📱</span>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter phone number"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <div class="input-box">
+
+                        <span>✉️</span>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter email address"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- ADDRESS -->
+
+                <div class="form-group">
+
+                    <label for="address">
+                        Address
+                    </label>
+
+                    <div class="input-box textarea-box">
+
+                        <span>📍</span>
+
+                        <textarea
+                            id="address"
+                            name="address"
+                            placeholder="Enter your address"
+                            rows="3"
+                            required
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="input-box">
+
+                        <span>🔒</span>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create password"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="input-box">
+
+                        <span>🔐</span>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Confirm password"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- TERMS -->
+
+                <div class="terms">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        required
+                    >
+
+                    <label for="terms">
+                        I agree to the voting system
+                        <a href="#">terms and conditions</a>.
+                    </label>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    class="register-btn"
+                >
+                    Create Voter Account
+                    <span>→</span>
+                </button>
+
+
+                <!-- LOGIN -->
+
+                <p class="login-text">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login here
+                    </a>
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>
+        © 2026 VoteSecure | Online Voting System
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
